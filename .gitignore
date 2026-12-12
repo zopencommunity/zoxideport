@@ -1,0 +1,11 @@
+log/
+log.DEV/
+log.STABLE/
+build/
+install/
+.pip-cache/
+.zoslib_hooks/
+zoxide/
+lib/
+*.o
+user_shims.*

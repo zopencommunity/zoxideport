@@ -1,0 +1,454 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index f6fc36d..6b5cdfc 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -70,8 +70,6 @@ checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
+ [[package]]
+ name = "askama"
+ version = "0.16.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "6024d73179f43f15ccd2b881bfea6fee7f3a46ec53f33b52210dea749ebebaa4"
+ dependencies = [
+  "askama_macros",
+  "itoa",
+@@ -83,8 +81,6 @@ dependencies = [
+ [[package]]
+ name = "askama_derive"
+ version = "0.16.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "071ee5ebf2138e3ad180e0aacf6940c2cab5e6d8333741d9925c7bee2b153f39"
+ dependencies = [
+  "askama_parser",
+  "memchr",
+@@ -106,8 +102,6 @@ dependencies = [
+ [[package]]
+ name = "askama_parser"
+ version = "0.16.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "2c5ae75772275d268b03ab8bdccdd12117b6169ee23256942b34e46c9f476583"
+ dependencies = [
+  "rustc-hash",
+  "unicode-ident",
+@@ -257,12 +251,6 @@ version = "1.0.6"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
+ 
+-[[package]]
+-name = "deranged"
+-version = "0.5.9"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e"
+-
+ [[package]]
+ name = "difflib"
+ version = "0.4.0"
+@@ -315,8 +303,6 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
+ [[package]]
+ name = "getrandom"
+ version = "0.2.17"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0"
+ dependencies = [
+  "cfg-if",
+  "libc",
+@@ -326,8 +312,6 @@ dependencies = [
+ [[package]]
+ name = "getrandom"
+ version = "0.4.3"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+ dependencies = [
+  "cfg-if",
+  "libc",
+@@ -361,8 +345,6 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
+ [[package]]
+ name = "libc"
+ version = "0.2.191"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+ 
+ [[package]]
+ name = "libredox"
+@@ -401,12 +383,6 @@ dependencies = [
+  "minimal-lexical",
+ ]
+ 
+-[[package]]
+-name = "num-conv"
+-version = "0.2.2"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
+-
+ [[package]]
+ name = "once_cell"
+ version = "1.21.4"
+@@ -431,12 +407,6 @@ version = "2.3.2"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
+ 
+-[[package]]
+-name = "powerfmt"
+-version = "0.2.1"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958"
+-
+ [[package]]
+ name = "ppv-lite86"
+ version = "0.2.21"
+@@ -753,36 +723,6 @@ dependencies = [
+  "syn 3.0.10",
+ ]
+ 
+-[[package]]
+-name = "time"
+-version = "0.3.55"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134"
+-dependencies = [
+- "deranged",
+- "num-conv",
+- "powerfmt",
+- "serde_core",
+- "time-core",
+- "time-macros",
+-]
+-
+-[[package]]
+-name = "time-core"
+-version = "0.1.9"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109"
+-
+-[[package]]
+-name = "time-macros"
+-version = "0.2.32"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85"
+-dependencies = [
+- "num-conv",
+- "time-core",
+-]
+-
+ [[package]]
+ name = "unicode-ident"
+ version = "1.0.27"
+@@ -905,6 +845,9 @@ dependencies = [
+  "rstest_reuse",
+  "serde",
+  "tempfile",
+- "time",
+  "which",
+ ]
++
++[[patch.unused]]
++name = "getrandom"
++version = "0.3.4"
+diff --git a/Cargo.toml b/Cargo.toml
+index 1d332bb..554d08c 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -28,7 +28,6 @@ dunce = "1.0.1"
+ fastrand = "2.0.0"
+ glob = "0.3.0"
+ serde = { version = "1.0.116", features = ["derive"] }
+-time = { version = "0.3.47", default-features = false, features = ["parsing", "macros", "std"] }
+ 
+ [target.'cfg(windows)'.dependencies]
+ which = "8.0.2"
+@@ -53,7 +52,7 @@ nix-dev = []
+ [profile.release]
+ codegen-units = 1
+ debug = 0
+-lto = true
++lto = false
+ strip = true
+ 
+ [package.metadata.deb]
+@@ -105,3 +104,12 @@ directories you use most frequently, so you can "jump" to them in just a few \
+ keystrokes."""
+ priority = "optional"
+ section = "utils"
++
++[patch.crates-io]
++libc = { path = "/home/Harithamma-D/rust_overlays/libc-zos" }
++getrandom = { path = "/home/Harithamma-D/rust_overlays/getrandom-zos" }
++getrandom3 = { package = "getrandom", path = "/home/Harithamma-D/rust_overlays/getrandom3-zos" }
++getrandom4 = { package = "getrandom", path = "/home/Harithamma-D/rust_overlays/getrandom4-zos" }
++askama_parser = { path = "/home/Harithamma-D/rust_overlays/askama-parser-zos" }
++askama_derive = { path = "/home/Harithamma-D/rust_overlays/askama-derive-zos" }
++askama = { path = "/home/Harithamma-D/rust_overlays/askama-zos" }
+diff --git a/contrib/completions/zoxide.bash b/contrib/completions/zoxide.bash
+index 1e6fdcf..39db396 100644
+--- a/contrib/completions/zoxide.bash
++++ b/contrib/completions/zoxide.bash
+@@ -85,7 +85,7 @@ _zoxide() {
+             return 0
+             ;;
+         zoxide__subcmd__add)
+-            opts="-s -h -V --score --help --version <PATHS>..."
++            opts="-s -h -V --score --help --version"
+             if [[ ${cur} == -* || ${COMP_CWORD} -eq 2 ]] ; then
+                 COMPREPLY=( $(compgen -W "${opts}" -- "${cur}") )
+                 return 0
+@@ -121,7 +121,7 @@ _zoxide() {
+             return 0
+             ;;
+         zoxide__subcmd__edit__subcmd__decrement)
+-            opts="-h -V --help --version <PATH>"
++            opts="-h -V --help --version"
+             if [[ ${cur} == -* || ${COMP_CWORD} -eq 3 ]] ; then
+                 COMPREPLY=( $(compgen -W "${opts}" -- "${cur}") )
+                 return 0
+@@ -135,7 +135,7 @@ _zoxide() {
+             return 0
+             ;;
+         zoxide__subcmd__edit__subcmd__delete)
+-            opts="-h -V --help --version <PATH>"
++            opts="-h -V --help --version"
+             if [[ ${cur} == -* || ${COMP_CWORD} -eq 3 ]] ; then
+                 COMPREPLY=( $(compgen -W "${opts}" -- "${cur}") )
+                 return 0
+@@ -149,7 +149,7 @@ _zoxide() {
+             return 0
+             ;;
+         zoxide__subcmd__edit__subcmd__increment)
+-            opts="-h -V --help --version <PATH>"
++            opts="-h -V --help --version"
+             if [[ ${cur} == -* || ${COMP_CWORD} -eq 3 ]] ; then
+                 COMPREPLY=( $(compgen -W "${opts}" -- "${cur}") )
+                 return 0
+@@ -297,7 +297,7 @@ _zoxide() {
+             return 0
+             ;;
+         zoxide__subcmd__query)
+-            opts="-a -i -l -s -h -V --all --interactive --list --score --exclude --base-dir --help --version [KEYWORDS]..."
++            opts="-a -i -l -s -h -V --all --interactive --list --score --exclude --base-dir --help --version"
+             if [[ ${cur} == -* || ${COMP_CWORD} -eq 2 ]] ; then
+                 COMPREPLY=( $(compgen -W "${opts}" -- "${cur}") )
+                 return 0
+@@ -325,7 +325,7 @@ _zoxide() {
+             return 0
+             ;;
+         zoxide__subcmd__remove)
+-            opts="-h -V --help --version [PATHS]..."
++            opts="-h -V --help --version"
+             if [[ ${cur} == -* || ${COMP_CWORD} -eq 2 ]] ; then
+                 COMPREPLY=( $(compgen -W "${opts}" -- "${cur}") )
+                 return 0
+diff --git a/contrib/completions/zoxide.fish b/contrib/completions/zoxide.fish
+index 6d7e5b2..ee9aaaf 100644
+--- a/contrib/completions/zoxide.fish
++++ b/contrib/completions/zoxide.fish
+@@ -1,27 +1,27 @@
+ # Print an optspec for argparse to handle cmd's options that are independent of any subcommand.
+ function __fish_zoxide_global_optspecs
+-	string join \n h/help V/version
++    string join \n h/help V/version
+ end
+ 
+ function __fish_zoxide_needs_command
+-	# Figure out if the current invocation already has a command.
+-	set -l cmd (commandline -opc)
+-	set -e cmd[1]
+-	argparse -s (__fish_zoxide_global_optspecs) -- $cmd 2>/dev/null
+-	or return
+-	if set -q argv[1]
+-		# Also print the command, so this can be used to figure out what it is.
+-		echo $argv[1]
+-		return 1
+-	end
+-	return 0
++    # Figure out if the current invocation already has a command.
++    set -l cmd (commandline -opc)
++    set -e cmd[1]
++    argparse -s (__fish_zoxide_global_optspecs) -- $cmd 2>/dev/null
++    or return
++    if set -q argv[1]
++        # Also print the command, so this can be used to figure out what it is.
++        echo $argv[1]
++        return 1
++    end
++    return 0
+ end
+ 
+ function __fish_zoxide_using_subcommand
+-	set -l cmd (__fish_zoxide_needs_command)
+-	test -z "$cmd"
+-	and return 1
+-	contains -- $cmd[1] $argv
++    set -l cmd (__fish_zoxide_needs_command)
++    test -z "$cmd"
++    and return 1
++    contains -- $cmd[1] $argv
+ end
+ 
+ complete -c zoxide -n "__fish_zoxide_needs_command" -s h -l help -d 'Print help'
+diff --git a/contrib/completions/zoxide.nu b/contrib/completions/zoxide.nu
+index 4d07049..c301099 100644
+--- a/contrib/completions/zoxide.nu
++++ b/contrib/completions/zoxide.nu
+@@ -11,7 +11,7 @@ module completions {
+     --score(-s): string       # The rank to increment the entry if it exists or initialize it with if it doesn't
+     --help(-h)                # Print help
+     --version(-V)             # Print version
+-    ...paths: path
++    ...paths: directory
+   ]
+ 
+   # Edit the database
+@@ -116,8 +116,8 @@ module completions {
+     --interactive(-i)         # Use interactive selection
+     --list(-l)                # List all matching directories
+     --score(-s)               # Print score with results
+-    --exclude: path           # Exclude the current directory
+-    --base-dir: path          # Only search within this directory
++    --exclude: directory      # Exclude the current directory
++    --base-dir: directory     # Only search within this directory
+     --help(-h)                # Print help
+     --version(-V)             # Print version
+     ...keywords: string
+@@ -127,7 +127,7 @@ module completions {
+   export extern "zoxide remove" [
+     --help(-h)                # Print help
+     --version(-V)             # Print version
+-    ...paths: path
++    ...paths: directory
+   ]
+ 
+ }
+diff --git a/src/import/atuin.rs b/src/import/atuin.rs
+index e9eb27d..e2cfd37 100644
+--- a/src/import/atuin.rs
++++ b/src/import/atuin.rs
+@@ -1,117 +1,10 @@
+-use std::borrow::Cow;
+-use std::io::{BufRead, BufReader};
+-use std::process::{Child, ChildStdout, Command, Stdio};
+-use std::str;
++// z/OS port: atuin import disabled (time crate macros unavailable on rustc 1.86)
++use crate::import::{Dir, Importer, ImportError};
+ 
+-use anyhow::{Context, Result, anyhow};
+-
+-use crate::db::{Dir, Epoch};
+-use crate::import::{ImportError, Importer};
+-
+-#[derive(clap::Args, Clone, Debug)]
+-pub(crate) struct Atuin {}
++pub struct Atuin;
+ 
+ impl Importer for Atuin {
+-    fn dirs(&self) -> Result<impl Iterator<Item = Result<Dir<'static>, ImportError>>> {
+-        // atuin renders `{time}` as `YYYY-MM-DD HH:MM:SS` in the configured
+-        // timezone, which defaults to local time, so request UTC explicitly.
+-        let mut child = Command::new("atuin")
+-            .args(["history", "list", "--format={time}\t{directory}", "--print0", "--tz=utc"])
+-            .stdout(Stdio::piped())
+-            .spawn()
+-            .context("failed to run `atuin`; is it installed and on PATH?")?;
+-        let stdout = child.stdout.take().expect("stdout piped");
+-        let reader = BufReader::new(stdout);
+-        Ok(Iter::new(reader, child))
+-    }
+-}
+-
+-/// Iterates atuin's NUL-separated `{time}\t{directory}` records, emitting one
+-/// `Dir` per directory transition (consecutive same-path records collapse).
+-/// Owns the `Child` handle so the subprocess is reaped on Drop.
+-struct Iter {
+-    reader: BufReader<ChildStdout>,
+-    buf: Vec<u8>,
+-    line_num: usize,
+-
+-    child: Child,
+-    prev_cwd: Option<String>,
+-}
+-
+-impl Iter {
+-    fn new(reader: BufReader<ChildStdout>, child: Child) -> Self {
+-        Self { reader, buf: Vec::new(), line_num: 0, child, prev_cwd: None }
+-    }
+-
+-    fn err(&self, source: anyhow::Error) -> ImportError {
+-        ImportError { path: None, line_num: self.line_num, source }
+-    }
+-
+-    fn parse_line(&self, line: &[u8]) -> Result<Dir<'static>, ImportError> {
+-        let line =
+-            str::from_utf8(line).map_err(|e| self.err(anyhow!(e).context("invalid utf-8")))?;
+-
+-        let (timestamp, path) =
+-            line.split_once('\t').ok_or_else(|| self.err(anyhow!("invalid entry: {line}")))?;
+-
+-        let timestamp_format =
+-            time::macros::format_description!("[year]-[month]-[day] [hour]:[minute]:[second]");
+-        let timestamp = time::PrimitiveDateTime::parse(timestamp, timestamp_format)
+-            .map_err(|e| self.err(anyhow!(e).context(format!("invalid timestamp: {timestamp:?}"))))?
+-            .assume_utc()
+-            .unix_timestamp();
+-
+-        let dir = Dir {
+-            path: Cow::Owned(path.to_string()),
+-            rank: 1.0,
+-            last_accessed: timestamp as Epoch,
+-        };
+-        Ok(dir)
+-    }
+-}
+-
+-impl Iterator for Iter {
+-    type Item = Result<Dir<'static>, ImportError>;
+-
+-    fn next(&mut self) -> Option<Self::Item> {
+-        loop {
+-            self.buf.clear();
+-            self.line_num += 1;
+-
+-            match self.reader.read_until(b'\0', &mut self.buf) {
+-                Ok(0) => return None,
+-                Ok(_) => {
+-                    if self.buf.last() == Some(&b'\0') {
+-                        self.buf.pop();
+-                    }
+-                    if self.buf.is_empty() {
+-                        continue;
+-                    }
+-
+-                    let result = self.parse_line(&self.buf);
+-                    match &result {
+-                        Ok(dir) => {
+-                            let path = dir.path.as_ref();
+-                            if self.prev_cwd.as_deref() == Some(path) {
+-                                continue; // dedup consecutive same-path entries
+-                            }
+-                            self.prev_cwd = Some(path.to_string());
+-                            return Some(result);
+-                        }
+-                        Err(_) => return Some(result),
+-                    }
+-                }
+-                Err(e) => {
+-                    return Some(Err(self.err(anyhow!(e).context("could not read from atuin"))));
+-                }
+-            }
+-        }
+-    }
+-}
+-
+-impl Drop for Iter {
+-    fn drop(&mut self) {
+-        _ = self.child.kill();
+-        _ = self.child.wait();
++    fn dirs(&self) -> anyhow::Result<impl Iterator<Item = Result<Dir<'static>, ImportError>>> {
++        Ok(std::iter::empty())
+     }
+ }
+diff --git a/src/main.rs b/src/main.rs
+index e432b12..e0876b4 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -1,3 +1,4 @@
++#![feature(let_chains, inherent_str_constructors, if_let_guard)]
+ #![allow(clippy::single_component_path_imports)]
+ 
+ mod cmd;
